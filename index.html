@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trinità Odontologia Estética e Reabilitação Oral</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy-deep:#0a1620;
+    --navy:#0f2233;
+    --navy-panel:#132a3d;
+    --navy-line:#22394d;
+    --silver:#b9c3cc;
+    --silver-dim:#7c8b96;
+    --gold:#c8a565;
+    --gold-soft:#e3cf9e;
+    --ivory:#f3f0e8;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--navy-deep);
+    color:var(--ivory);
+    font-family:'Manrope', sans-serif;
+    font-weight:400;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,.serif{
+    font-family:'Fraunces', serif;
+    font-weight:500;
+    letter-spacing:0.01em;
+  }
+  a{color:inherit; text-decoration:none;}
+  img{max-width:100%; display:block;}
+  .wrap{max-width:1080px; margin:0 auto; padding:0 28px;}
+  section{padding:96px 0;}
+  @media (max-width:640px){ section{padding:64px 0;} }
+
+  /* ---------- signature: smile-arc divider ---------- */
+  .smile-arc{width:120px; height:28px; margin:28px auto; opacity:0.9;}
+  .smile-arc path{
+    fill:none; stroke:var(--gold); stroke-width:1.4;
+    stroke-dasharray:160; stroke-dashoffset:160;
+    animation:draw 1.6s ease forwards 0.4s;
+  }
+  @keyframes draw{ to{stroke-dashoffset:0;} }
+  .divider-line{
+    width:100%; height:1px;
+    background:linear-gradient(90deg, transparent, var(--navy-line) 20%, var(--navy-line) 80%, transparent);
+  }
+
+  /* ---------- nav ---------- */
+  header{
+    position:fixed; top:0; left:0; right:0; z-index:50;
+    background:rgba(10,22,32,0.82); backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--navy-line);
+  }
+  .nav{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:16px 28px; max-width:1080px; margin:0 auto;
+  }
+  .brand{display:flex; align-items:center; gap:10px;}
+  .brand .mark{width:22px; height:22px;}
+  .brand .word{font-family:'Fraunces', serif; font-size:1.05rem; letter-spacing:0.14em; text-transform:uppercase;}
+  .nav-links{display:flex; gap:28px; font-size:0.82rem; letter-spacing:0.04em; text-transform:uppercase; color:var(--silver);}
+  .nav-links a:hover{color:var(--gold-soft);}
+  .nav-cta{
+    font-size:0.78rem; letter-spacing:0.04em; text-transform:uppercase;
+    border:1px solid var(--gold); color:var(--gold-soft);
+    padding:9px 18px; border-radius:2px; white-space:nowrap;
+    transition:background 0.25s, color 0.25s;
+  }
+  .nav-cta:hover{background:var(--gold); color:var(--navy-deep);}
+  @media (max-width:760px){ .nav-links{display:none;} }
+
+  /* ---------- hero ---------- */
+  .hero{
+    min-height:100svh;
+    display:flex; flex-direction:column; align-items:center; justify-content:center;
+    text-align:center; padding-top:120px;
+    background:
+      radial-gradient(ellipse at 50% -10%, rgba(200,165,101,0.10), transparent 55%),
+      linear-gradient(180deg, var(--navy-deep), var(--navy) 70%, var(--navy-deep));
+  }
+  .hero .mark-lg{width:52px; height:52px; margin-bottom:22px; opacity:0.92;}
+  .eyebrow{
+    font-size:0.72rem; letter-spacing:0.28em; text-transform:uppercase;
+    color:var(--silver-dim); margin-bottom:18px;
+  }
+  .hero h1{
+    font-size:clamp(2.4rem, 6vw, 4.4rem);
+    letter-spacing:0.03em;
+    text-transform:uppercase;
+    color:var(--ivory);
+  }
+  .hero .sub{
+    font-family:'Fraunces', serif; font-style:italic; font-weight:400;
+    font-size:clamp(1.05rem, 2vw, 1.4rem);
+    color:var(--gold-soft);
+    margin-top:6px;
+  }
+  .hero p.tagline{
+    max-width:520px; margin:26px auto 0;
+    color:var(--silver); font-size:1.02rem;
+  }
+  .hero-ctas{display:flex; gap:14px; justify-content:center; margin-top:38px; flex-wrap:wrap;}
+  .btn{
+    padding:14px 30px; border-radius:2px; font-size:0.85rem;
+    letter-spacing:0.05em; text-transform:uppercase; font-weight:600;
+    transition:transform 0.2s, box-shadow 0.2s;
+  }
+  .btn-gold{background:var(--gold); color:var(--navy-deep);}
+  .btn-gold:hover{transform:translateY(-2px); box-shadow:0 10px 24px rgba(200,165,101,0.28);}
+  .btn-ghost{border:1px solid var(--navy-line); color:var(--ivory);}
+  .btn-ghost:hover{border-color:var(--gold); color:var(--gold-soft);}
+
+  .rating-pill{
+    margin-top:44px; display:inline-flex; align-items:center; gap:8px;
+    border:1px solid var(--navy-line); padding:8px 18px; border-radius:30px;
+    font-size:0.8rem; color:var(--silver); background:rgba(255,255,255,0.02);
+  }
+  .rating-pill .stars{color:var(--gold); letter-spacing:1px;}
+
+  /* ---------- reveal ---------- */
+  .reveal{opacity:0; transform:translateY(24px); transition:opacity 0.8s ease, transform 0.8s ease;}
+  .reveal.in{opacity:1; transform:translateY(0);}
+
+  /* ---------- eyebrow-label ---------- */
+  .label{
+    font-size:0.72rem; letter-spacing:0.24em; text-transform:uppercase;
+    color:var(--gold); margin-bottom:14px; display:block;
+  }
+  .section-head{text-align:center; max-width:640px; margin:0 auto 56px;}
+  .section-head h2{font-size:clamp(1.7rem, 3.4vw, 2.4rem); color:var(--ivory);}
+  .section-head p{color:var(--silver); margin-top:14px; font-size:0.98rem;}
+
+  /* ---------- missão / visão ---------- */
+  .mv-grid{display:grid; grid-template-columns:1fr 1fr; gap:1px; background:var(--navy-line); border:1px solid var(--navy-line);}
+  .mv-card{background:var(--navy); padding:44px 38px;}
+  .mv-card h3{font-size:1.3rem; color:var(--gold-soft); margin-bottom:16px;}
+  .mv-card p{color:var(--silver); font-size:0.98rem;}
+  @media (max-width:720px){ .mv-grid{grid-template-columns:1fr;} }
+
+  /* ---------- valores ---------- */
+  .valores-bg{background:var(--navy-panel); border-top:1px solid var(--navy-line); border-bottom:1px solid var(--navy-line);}
+  .valores-grid{
+    display:grid; grid-template-columns:repeat(4, 1fr); gap:1px;
+    background:var(--navy-line); border:1px solid var(--navy-line);
+  }
+  .valor{background:var(--navy-panel); padding:30px 20px; text-align:center;}
+  .valor .glyph{
+    width:30px; height:30px; margin:0 auto 14px; color:var(--gold);
+  }
+  .valor span{font-size:0.82rem; letter-spacing:0.06em; text-transform:uppercase; color:var(--silver);}
+  @media (max-width:720px){ .valores-grid{grid-template-columns:repeat(2, 1fr);} }
+
+  /* ---------- especialidades ---------- */
+  .esp-grid{display:grid; grid-template-columns:1fr 1fr; gap:24px;}
+  .esp-card{
+    border:1px solid var(--navy-line); padding:40px 34px; position:relative;
+    background:linear-gradient(180deg, rgba(200,165,101,0.03), transparent);
+  }
+  .esp-card .num{position:absolute; top:24px; right:28px; font-family:'Fraunces',serif; font-size:0.85rem; color:var(--navy-line);}
+  .esp-card h3{font-size:1.35rem; color:var(--ivory); margin-bottom:14px;}
+  .esp-card p{color:var(--silver); font-size:0.95rem;}
+  .esp-note{
+    margin-top:10px; font-size:0.78rem; color:var(--silver-dim); font-style:italic;
+  }
+  @media (max-width:720px){ .esp-grid{grid-template-columns:1fr;} }
+
+  /* ---------- antes e depois ---------- */
+  .ad-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:18px;}
+  .ad-slot{
+    aspect-ratio:4/5; border:1px solid var(--navy-line);
+    display:flex; align-items:center; justify-content:center;
+    text-align:center; padding:0; color:var(--silver-dim); font-size:0.82rem;
+    background:rgba(255,255,255,0.015);
+    overflow:hidden;
+  }
+  .ad-slot img{width:100%; height:100%; object-fit:cover; object-position:center 30%;}
+  @media (max-width:720px){ .ad-grid{grid-template-columns:1fr 1fr;} }
+  @media (max-width:480px){ .ad-grid{grid-template-columns:1fr;} }
+
+  /* ---------- sobre ---------- */
+  .sobre{display:grid; grid-template-columns:0.85fr 1.15fr; gap:50px; align-items:center;}
+  .sobre-photo{
+    aspect-ratio:3/4; border:1px solid var(--navy-line);
+    display:flex; align-items:center; justify-content:center;
+    color:var(--silver-dim); font-size:0.82rem; text-align:center; padding:20px;
+    background:rgba(255,255,255,0.015);
+    overflow:hidden;
+  }
+  .sobre-photo img{width:100%; height:100%; object-fit:cover;}
+  .sobre-text p{color:var(--silver); margin-bottom:16px; font-size:1rem;}
+  .sobre-text .sig{font-family:'Fraunces', serif; font-style:italic; color:var(--gold-soft); font-size:1.15rem; margin-top:22px;}
+  @media (max-width:760px){ .sobre{grid-template-columns:1fr;} }
+
+  /* ---------- contato ---------- */
+  .contato-bg{
+    background:linear-gradient(180deg, var(--navy-deep), var(--navy) 60%, var(--navy-deep));
+    border-top:1px solid var(--navy-line);
+  }
+  .contato-grid{display:grid; grid-template-columns:1fr 1fr; gap:50px;}
+  .contato-info .item{margin-bottom:26px;}
+  .contato-info .k{font-size:0.72rem; letter-spacing:0.2em; text-transform:uppercase; color:var(--gold); margin-bottom:6px;}
+  .contato-info .v{color:var(--ivory); font-size:1.02rem;}
+  .contato-info .v a{border-bottom:1px solid var(--navy-line);}
+  .contato-info .v a:hover{color:var(--gold-soft); border-color:var(--gold-soft);}
+  .map-frame{border:1px solid var(--navy-line); aspect-ratio:4/3; width:100%;}
+  @media (max-width:760px){ .contato-grid{grid-template-columns:1fr;} }
+
+  footer{
+    padding:40px 0; text-align:center; border-top:1px solid var(--navy-line);
+    color:var(--silver-dim); font-size:0.8rem;
+  }
+  footer .brand{justify-content:center; margin-bottom:14px;}
+
+  ::selection{background:var(--gold); color:var(--navy-deep);}
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="nav">
+    <a href="#top" class="brand">
+      <svg class="mark" viewBox="0 0 48 48" fill="none"><path d="M24 6c1 6 5 9 10 10-5 1-9 4-10 10-1-6-5-9-10-10 5-1 9-4 10-10z" stroke="#c8a565" stroke-width="1.3"/></svg>
+      <span class="word">Trinità</span>
+    </a>
+    <div class="nav-links">
+      <a href="#missao">Sobre</a>
+      <a href="#especialidades">Especialidades</a>
+      <a href="#antes-depois">Antes &amp; Depois</a>
+      <a href="#contato">Contato</a>
+    </div>
+    <a class="nav-cta" href="https://wa.me/5569999470107" target="_blank" rel="noopener">Agendar</a>
+  </nav>
+</header>
+
+<section class="hero" id="top">
+  <svg class="mark-lg" viewBox="0 0 48 48" fill="none"><path d="M24 6c1 6 5 9 10 10-5 1-9 4-10 10-1-6-5-9-10-10 5-1 9-4 10-10z" stroke="#c8a565" stroke-width="1"/></svg>
+  <div class="eyebrow">Odontologia Estética &amp; Reabilitação Oral</div>
+  <h1>Trinità</h1>
+  <div class="sub">Ji-Paraná, Rondônia</div>
+
+  <svg class="smile-arc" viewBox="0 0 120 28"><path d="M4 4 Q60 30 116 4"/></svg>
+
+  <p class="tagline">Devolvendo função, estética e confiança ao seu sorriso.</p>
+
+  <div class="hero-ctas">
+    <a class="btn btn-gold" href="https://wa.me/5569999470107" target="_blank" rel="noopener">Marcar avaliação</a>
+    <a class="btn btn-ghost" href="https://instagram.com/trinita_odontologia" target="_blank" rel="noopener">@trinita_odontologia</a>
+  </div>
+
+  <div class="rating-pill">
+    <span class="stars">★★★★★</span> 5,0 no Google · 3 avaliações
+  </div>
+</section>
+
+<section id="missao">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="label">Quem somos</span>
+      <h2>Missão &amp; Visão</h2>
+    </div>
+  </div>
+  <div class="wrap reveal">
+    <div class="mv-grid">
+      <div class="mv-card">
+        <h3>Missão</h3>
+        <p>Transformar sorrisos e vidas por meio de uma odontologia moderna, ética e humanizada.</p>
+      </div>
+      <div class="mv-card">
+        <h3>Visão</h3>
+        <p>Ser uma clínica odontológica admirada da região, reconhecida pela excelência, confiança e cuidado integral ao paciente.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="valores-bg">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="label">O que nos guia</span>
+      <h2>Valores</h2>
+    </div>
+  </div>
+  <div class="wrap reveal">
+    <div class="valores-grid">
+      <div class="valor"><svg class="glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 2l2.5 6.5L21 11l-6.5 2.5L12 20l-2.5-6.5L3 11l6.5-2.5z"/></svg><span>Excelência</span></div>
+      <div class="valor"><svg class="glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 3v18M5 8l-3 5a4 4 0 008 0l-3-5zM19 8l-3 5a4 4 0 008 0l-3-5zM5 8h14"/></svg><span>Ética</span></div>
+      <div class="valor"><svg class="glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M20 8.6c0 5-8 10.4-8 10.4S4 13.6 4 8.6a4.4 4.4 0 018-2.6 4.4 4.4 0 018 2.6z"/></svg><span>Humanização</span></div>
+      <div class="valor"><svg class="glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 21s7-4.35 7-10V6l-7-3-7 3v5c0 5.65 7 10 7 10z"/></svg><span>Confiança</span></div>
+      <div class="valor"><svg class="glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg><span>Inovação</span></div>
+      <div class="valor"><svg class="glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><span>Respeito</span></div>
+      <div class="valor"><svg class="glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M9 12l2 2 4-4M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg><span>Comprometimento</span></div>
+      <div class="valor"><svg class="glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 2v20M8 6h8M7 12h10M6 18h12"/></svg><span>Fé</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="especialidades">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="label">Cuidado completo</span>
+      <h2>Especialidades</h2>
+      <p>As duas frentes que dão nome à clínica.</p>
+    </div>
+    <div class="esp-grid reveal">
+      <div class="esp-card">
+        <span class="num">I</span>
+        <h3>Odontologia Estética</h3>
+        <p>Cuidados voltados à harmonia e beleza do sorriso, com foco em autoestima e naturalidade.</p>
+        <p class="esp-note">Editar aqui: listar os tratamentos estéticos oferecidos (ex.: clareamento, facetas, lentes).</p>
+      </div>
+      <div class="esp-card">
+        <span class="num">II</span>
+        <h3>Reabilitação Oral</h3>
+        <p>Recuperação da função e estrutura do sorriso, com planejamento individualizado para cada paciente.</p>
+        <p class="esp-note">Editar aqui: listar os tratamentos de reabilitação oferecidos (ex.: implantes, próteses).</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="antes-depois" class="valores-bg">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="label">Resultados reais</span>
+      <h2>Antes &amp; Depois</h2>
+      <p>Substitua os espaços abaixo pelas fotos reais dos casos da clínica.</p>
+    </div>
+    <div class="ad-grid reveal">
+      <div class="ad-slot"><img src="assets/antes-depois-1.jpeg" alt="Antes e depois de tratamento estético Trinità" loading="lazy"></div>
+      <div class="ad-slot"><img src="assets/antes-depois-3.jpeg" alt="Antes e depois de reabilitação oral Trinità" loading="lazy"></div>
+      <div class="ad-slot"><img src="assets/antes-depois-2.jpeg" alt="Antes e depois de limpeza e clareamento Trinità" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section id="sobre">
+  <div class="wrap sobre reveal">
+    <div class="sobre-photo"><img src="assets/fachada.jpeg" alt="Fachada da clínica Trinità em Ji-Paraná" loading="lazy"></div>
+    <div class="sobre-text">
+      <span class="label">A clínica</span>
+      <h2 style="margin-bottom:18px; font-size:1.9rem;">Cuidado que se sente na primeira visita</h2>
+      <p>Devolvendo função, estética e confiança ao seu sorriso, a Trinità une técnica e acolhimento em cada atendimento.</p>
+      <p>Localizada no Centro de Ji-Paraná, a clínica atende com nota 5,0 no Google, avaliada por pacientes da região.</p>
+      <p style="font-size:0.85rem; color:var(--silver-dim); font-style:italic;">Editar aqui: trocar pela foto da equipe, se preferir.</p>
+      <div class="sig">— Equipe Trinità</div>
+    </div>
+  </div>
+</section>
+
+<section id="contato" class="contato-bg">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="label">Fale com a gente</span>
+      <h2>Contato</h2>
+    </div>
+    <div class="contato-grid reveal">
+      <div class="contato-info">
+        <div class="item">
+          <div class="k">Endereço</div>
+          <div class="v">Av. Marechal Rondon, 630, Centro<br>Ji-Paraná - RO, 76900-058</div>
+        </div>
+        <div class="item">
+          <div class="k">WhatsApp</div>
+          <div class="v"><a href="https://wa.me/5569999470107" target="_blank" rel="noopener">(69) 99947-0107</a></div>
+        </div>
+        <div class="item">
+          <div class="k">Instagram</div>
+          <div class="v"><a href="https://instagram.com/trinita_odontologia" target="_blank" rel="noopener">@trinita_odontologia</a></div>
+        </div>
+        <div class="item">
+          <div class="k">Horário</div>
+          <div class="v" style="font-size:0.92rem; line-height:1.9;">
+            Segunda a sexta &nbsp;·&nbsp; 08:00–18:00<br>
+            Sábado &nbsp;·&nbsp; 08:00–12:00
+          </div>
+        </div>
+        <a class="btn btn-gold" style="display:inline-block; margin-top:8px;" href="https://wa.me/5569999470107" target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+      </div>
+      <iframe class="map-frame" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        src="https://www.google.com/maps?q=Av.+Marechal+Rondon,+630,+Centro,+Ji-Paran%C3%A1+-+RO,+76900-058&output=embed">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="brand" style="display:flex;">
+      <svg class="mark" viewBox="0 0 48 48" fill="none" width="18" height="18"><path d="M24 6c1 6 5 9 10 10-5 1-9 4-10 10-1-6-5-9-10-10 5-1 9-4 10-10z" stroke="#c8a565" stroke-width="1.3"/></svg>
+      <span class="word" style="margin-left:8px; font-size:0.9rem;">Trinità</span>
+    </div>
+    Odontologia Estética e Reabilitação Oral · Ji-Paraná, RO
+  </div>
+</footer>
+
+<script>
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, {threshold:0.15});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+
+</body>
+</html>
